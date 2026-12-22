@@ -1,16 +1,37 @@
-## Hi there 👋
+## 👋 Bonjour, moi c'est Koumba DIALLO
 
-<!--
-**koumbahub/koumbahub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 **Développeuse Web Full Stack Junior | Master 1 GLSI**
 
-Here are some ideas to get you started:
+## 👩‍💻 À propos de moi
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Étudiante en Master 1 Génie Logiciel et Systèmes d'Information à l'ESP de Dakar, je m'intéresse au développement web, au génie logiciel et à l'intelligence artificielle.
+
+J'aime concevoir des applications et développer des solutions informatiques répondant à des besoins concrets.
+
+## 🛠️ Compétences techniques
+
+- **Frontend :** HTML, CSS, JavaScript, Bootstrap
+- **Backend :** PHP, Laravel, Node.js
+- **Programmation :** Java, C
+- **Bases de données :** MySQL, SQL
+- **Outils :** Git, GitHub, VS Code, Composer, Laragon
+- **Systèmes :** Windows, Linux
+
+## 🚀 Projets
+
+- Plateforme de gestion des parrainages électoraux.
+- Plateforme de gestion des interventions chirurgicales.
+- Application d'apprentissage actif intégrant l'IA (DeepSeek V3).
+
+## 🎯 Centres d'intérêt
+
+- Développement Web
+- Intelligence artificielle
+- Génie logiciel
+- Ingénierie des données
+- Jeux vidéos
+
+## 📫 Contact
+
+- Email : koumbadiallo564@gmail.com
+- GitHub : [@koumbahub](https://github.com/koumbahub)
